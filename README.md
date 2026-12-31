@@ -59,6 +59,9 @@ the production bundle and serve *that* — real service worker, real offline beh
 Stop the server with Ctrl+C in that window rather than the [X] button: [X] orphans the
 node/vite process tree and leaves it squatting on the port.
 
+> If your organisation blocks scripts through Group Policy, neither launcher can run. In Command
+> Prompt, use `npm install`, then `npm run dev`.
+
 **Launcher options:** `Run.bat` and `Run.ps1` take the same parameters — `Run.bat` just forwards
 to `Run.ps1`, which holds the actual logic. Pass them straight through (e.g. `Run.bat -Port 8080`,
 or `.\Run.ps1 -BindHost localhost`):
